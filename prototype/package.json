@@ -1,0 +1,19 @@
+{
+  "name": "bc-parks-sniper-prototype",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "explore": "tsx --env-file=../.env site-exploration/explore.ts",
+    "timing": "tsx spikes/timing/test-timing.ts",
+    "session": "tsx --env-file=../.env spikes/session/test-session.ts"
+  },
+  "dependencies": {
+    "playwright": "^1.60.0",
+    "dotenv": "^16.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.22.3",
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "timestamp": "2026-05-25T23:13:12.997Z",
+  "baseUrl": "https://camping.bcparks.ca",
+  "loginUrl": "https://camping.bcparks.ca/login",
+  "postLoginUrl": "https://camping.bcparks.ca/account",
+  "urlStructure": {
+    "afterLogin": "https://camping.bcparks.ca/account",
+    "reservationsPage": "https://camping.bcparks.ca/",
+    "deepLinkPossible": "MAYBE — URL params not visible yet"
+  },
+  "loginSelectors": {
+    "cookieConsent": "#login-cookie-consent — must click before login form appears",
+    "emailField": "input[type=\"email\"] or input[formcontrolname=\"email\"] — id/formcontrolname: \"email\"",
+    "passwordField": "#password — direct id selector",
+    "submitButton": "#loginButton"
+  },
+  "searchSelectors": {},
+  "datePickerType": "calendar widget (click-based)",
+  "tentCountType": "unknown — manual inspection needed",
+  "campsiteListType": "unknown — may require date selection first",
+  "reserveButton": {
+    "found": true,
+    "disabled": false,
+    "strategy": "getByText(/reserve/i)",
+    "note": "count=1, visible=true, HTML=<small _ngcontent-ng-c1329641781=\"\">© 2026 Camis Inc. All rights reserved</small>"
+  },
+  "openQuestions": [
+    "Campground search input not found — check screenshots",
+    "Tent/party size UI not found — needs manual inspection",
+    "Campsite list not visible — may only appear after date selection",
+    "Deep-link URL structure unclear — check URL after selecting dates and campsite"
+  ],
+  "screenshots": [
+    "site-exploration/output/00-01-login-page.png",
+    "site-exploration/output/01-02-after-login.png",
+    "site-exploration/output/02-03-reservations-home.png",
+    "site-exploration/output/03-04-no-search.png",
+    "site-exploration/output/04-05-date-picker-area.png",
+    "site-exploration/output/05-06-campsite-area.png",
+    "site-exploration/output/06-07-final-state.png"
+  ]
+}
